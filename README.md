@@ -39,3 +39,5 @@ Free: 100 API requests/hour. Usage policy: 1-to-1 communication only, no bulk or
 - OpenAPI: https://deomail.com/openapi.json
 
 MIT License
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/deomail-com-deomail-mcp-server-11xb47?v=40f591c6b3dc74e6499d5aaa3433f4e2)](https://m8ven.ai/mcp/deomail-com-deomail-mcp-server-11xb47?s=readme)
